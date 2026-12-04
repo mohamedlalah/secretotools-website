@@ -1,0 +1,13 @@
+/* Secreto Prayer Clock pages — small additions on top of styles.css */
+.pc-hero{background:radial-gradient(circle at 78% 30%,rgba(217,181,74,.14),transparent 34%),radial-gradient(circle at 15% 15%,rgba(0,142,255,.12),transparent 34%)}
+.pc-icon{border-radius:26px;box-shadow:0 18px 45px rgba(217,181,74,.22)}
+.pc-hero .subtitle{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.pc-policy{grid-template-columns:repeat(2,1fr)}
+.pc-cmd{display:flex;gap:10px;align-items:center;margin:12px 0;padding:12px 14px;border:1px solid var(--line);border-radius:14px;background:#070b18;direction:ltr;text-align:left}
+.pc-cmd code{flex:1;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:14px;color:#ffe7a3;overflow-wrap:anywhere}
+.steps li>div{flex:1;min-width:0}
+[dir="rtl"] .breadcrumbs,[dir="rtl"] .title-row,[dir="rtl"] .steps li{direction:rtl}
+[dir="rtl"] .notice{border-left:0;border-right:4px solid var(--blue)}
+[dir="rtl"] .list{padding-left:0;padding-right:20px}
+[dir="rtl"] .check-list li::before{margin-right:0;margin-left:10px}
+@media(max-width:620px){.pc-policy{grid-template-columns:1fr}.pc-cmd{flex-direction:column;align-items:stretch}}

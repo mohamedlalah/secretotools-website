@@ -1,5 +1,11 @@
 # SecretoTools Website Changelog
 
+## Secreto Prayer Clock 1.0.0 pages
+
+- Added the Secreto Prayer Clock product page in English, French and Arabic (`/products/secreto-prayer-clock/`).
+- Added its privacy policy (`/privacy/`) and the screensaver guide (`/screensaver/`, target of the QR code in the app), including the Secreto TV Manager method.
+- Added the product to the homepage, product catalog (with JSON-LD) and sitemap. New assets in `assets/img/prayer-clock/` and `assets/css/prayer-clock.css`.
+
 ## v5.3 — Final QA & Enterprise Polish
 
 - Completed a full 90-page English/French/Arabic release audit.
