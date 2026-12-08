@@ -5,6 +5,7 @@
 - Added the Secreto TV Store product page in English, French and Arabic (`/products/secreto-tv-store/`), with the official GitHub release APK, installation steps, APK verification, real 1.0.0 screenshots and GPL-3.0 attribution to OpenShelf.
 - Added the language-neutral download page `/secreto-tv-store/` for TV browsers such as Downloader (no script, one large download button, language choice).
 - Added the product first on the homepage and in the product catalog (with JSON-LD), and to the sitemap. New assets in `assets/img/tv-store/` and `assets/css/tv-store.css`.
+- Added the official Downloader code `1889088` to the product pages (hero and installation steps) in English, French and Arabic.
 
 ## Secreto Prayer Clock 1.0.0 pages
 
