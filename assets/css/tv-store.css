@@ -1,0 +1,21 @@
+/* Secreto TV Store pages — small additions on top of styles.css (TV remote / Downloader friendly) */
+.ts-hero{background:radial-gradient(circle at 78% 30%,rgba(94,234,212,.14),transparent 34%),radial-gradient(circle at 15% 15%,rgba(0,142,255,.12),transparent 34%)}
+.ts-icon{border-radius:26px;box-shadow:0 18px 45px rgba(94,234,212,.22)}
+.ts-hero .subtitle{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.ts-download{min-height:68px;padding:16px 34px;font-size:22px;border-radius:18px}
+.ts-meta{color:var(--muted);font-size:14px;margin:10px 0 0}
+.ts-hash{display:block;margin:8px 0;padding:10px 12px;border:1px solid var(--line);border-radius:12px;background:#070b18;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:13px;color:#c9fff3;direction:ltr;text-align:left;overflow-wrap:anywhere}
+.ts-langs{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin:26px 0}
+.ts-langs .btn{min-width:180px;min-height:60px;font-size:20px}
+.ts-landing{text-align:center;padding:48px 0 70px}
+.ts-landing h1{margin:16px 0 6px}
+.ts-landing .ts-steps{max-width:760px;margin:30px auto 0;text-align:start}
+.ts-landing .ts-steps p{margin:6px 0}
+/* Strong, always-visible focus for D-pad navigation (some TV WebViews never set :focus-visible) */
+.ts-page a:focus,.ts-page button:focus{outline:4px solid #5eead4;outline-offset:4px;border-radius:14px}
+.ts-page .btn:focus{transform:scale(1.04);box-shadow:0 0 0 4px #5eead4,0 16px 40px rgba(94,234,212,.3)}
+[dir="rtl"] .breadcrumbs,[dir="rtl"] .title-row{direction:rtl}
+[dir="rtl"] .notice{border-left:0;border-right:4px solid var(--blue)}
+[dir="rtl"] .list{padding-left:0;padding-right:20px}
+[dir="rtl"] .check-list li::before{margin-right:0;margin-left:10px}
+@media(max-width:620px){.ts-download{width:100%}.ts-langs .btn{width:100%}}
