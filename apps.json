@@ -1,0 +1,432 @@
+{
+  "about": "Verified public application data for secretotools.com. Edit this file first, then run: python3 tools/apps.py build && python3 tools/apps.py check",
+  "verifiedOn": "2026-12-22",
+  "apps": [
+    {
+      "id": "secretotools-tv",
+      "name": "SecretoTools TV",
+      "identifier": "com.secretofnet.secretotoolstv",
+      "status": "released",
+      "channel": "google-play",
+      "version": "1.0.1",
+      "platforms": {
+        "en": "Android TV / Google TV",
+        "fr": "Android TV / Google TV",
+        "ar": "Android TV / Google TV"
+      },
+      "operatingSystem": "Android TV, Google TV",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.secretofnet.secretotoolstv",
+      "repositoryUrl": null,
+      "releaseUrl": null,
+      "downloadUrl": null,
+      "sha256": null,
+      "downloaderCode": null,
+      "pages": {
+        "en": "/products/secretotools-tv/",
+        "fr": "/fr/products/secretotools-tv/",
+        "ar": "/ar/products/secretotools-tv/"
+      },
+      "icon": "/assets/img/app-icon.png",
+      "image": "/assets/img/home.webp",
+      "category": {
+        "en": "TV utility",
+        "fr": "Outil TV",
+        "ar": "أداة للتلفزيون"
+      },
+      "description": {
+        "en": "A professional diagnostic toolkit built for Android TV and Google TV.",
+        "fr": "Une boîte à outils de diagnostic professionnelle conçue pour Android TV et Google TV.",
+        "ar": "حزمة أدوات تشخيص احترافية صُممت لأجهزة Android TV وGoogle TV."
+      },
+      "note": null
+    },
+    {
+      "id": "secreto-hub",
+      "name": "Secreto Hub",
+      "identifier": "com.secretotools.hub",
+      "status": "released",
+      "channel": "google-play",
+      "version": "1.0.3",
+      "platforms": {
+        "en": "Android TV / Google TV",
+        "fr": "Android TV / Google TV",
+        "ar": "Android TV / Google TV"
+      },
+      "operatingSystem": "Android TV, Google TV",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.secretotools.hub",
+      "repositoryUrl": null,
+      "releaseUrl": null,
+      "downloadUrl": null,
+      "sha256": null,
+      "downloaderCode": null,
+      "pages": {
+        "en": "/products/secreto-hub/",
+        "fr": "/fr/products/secreto-hub/",
+        "ar": "/ar/products/secreto-hub/"
+      },
+      "icon": "/assets/img/secreto-hub-icon.webp",
+      "image": "/assets/img/hub/home-ready.webp",
+      "category": {
+        "en": "File transfer",
+        "fr": "Transfert de fichiers",
+        "ar": "نقل الملفات"
+      },
+      "description": {
+        "en": "Send files from a phone or computer browser to Android TV over the local network.",
+        "fr": "Envoyez des fichiers depuis le navigateur d’un téléphone ou d’un ordinateur vers Android TV via le réseau local.",
+        "ar": "أرسل الملفات من متصفح الهاتف أو الكمبيوتر إلى Android TV عبر الشبكة المحلية."
+      },
+      "note": null
+    },
+    {
+      "id": "secreto-tv-shortcuts",
+      "name": "Secreto TV Shortcuts",
+      "identifier": "com.secreto.tvshortcuts",
+      "status": "released",
+      "channel": "google-play",
+      "version": "1.2.0",
+      "platforms": {
+        "en": "Android TV / Google TV",
+        "fr": "Android TV / Google TV",
+        "ar": "Android TV / Google TV"
+      },
+      "operatingSystem": "Android TV, Google TV",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.secreto.tvshortcuts",
+      "repositoryUrl": "https://github.com/mohamedlalah/SecretoTVShortcuts",
+      "releaseUrl": null,
+      "downloadUrl": null,
+      "sha256": null,
+      "downloaderCode": null,
+      "pages": {
+        "en": "/products/secreto-tv-shortcuts/",
+        "fr": "/fr/products/secreto-tv-shortcuts/",
+        "ar": "/ar/products/secreto-tv-shortcuts/"
+      },
+      "icon": "/assets/img/tv-shortcuts/icon.webp",
+      "image": "/assets/img/tv-shortcuts/main.webp",
+      "category": {
+        "en": "System shortcuts",
+        "fr": "Raccourcis système",
+        "ar": "اختصارات النظام"
+      },
+      "description": {
+        "en": "Remote-friendly shortcuts to useful Android TV and Google TV system settings.",
+        "fr": "Des raccourcis adaptés à la télécommande vers les paramètres système utiles d’Android TV et Google TV.",
+        "ar": "اختصارات مناسبة لجهاز التحكم إلى إعدادات النظام المفيدة في Android TV وGoogle TV."
+      },
+      "note": null
+    },
+    {
+      "id": "secreto-tv-screen-test",
+      "name": "Secreto TV Screen Test",
+      "identifier": "com.secreto.tvscreentest",
+      "status": "released",
+      "channel": "google-play",
+      "version": "1.0.2",
+      "platforms": {
+        "en": "Android TV / Google TV",
+        "fr": "Android TV / Google TV",
+        "ar": "Android TV / Google TV"
+      },
+      "operatingSystem": "Android TV, Google TV",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.secreto.tvscreentest",
+      "repositoryUrl": "https://github.com/mohamedlalah/SecretoTVScreenTest",
+      "releaseUrl": null,
+      "downloadUrl": null,
+      "sha256": null,
+      "downloaderCode": null,
+      "pages": {
+        "en": "/products/secreto-tv-screen-test/",
+        "fr": "/fr/products/secreto-tv-screen-test/",
+        "ar": "/ar/products/secreto-tv-screen-test/"
+      },
+      "icon": "/assets/img/secreto-tv-screen-test-icon.svg",
+      "image": "/assets/img/tv-screen-test/home-screen.webp",
+      "category": {
+        "en": "Display testing",
+        "fr": "Test d’écran",
+        "ar": "اختبار الشاشة"
+      },
+      "description": {
+        "en": "Visual screen tests and display information for Android TV and Google TV.",
+        "fr": "Tests visuels de l’écran et informations d’affichage pour Android TV et Google TV.",
+        "ar": "اختبارات بصرية للشاشة ومعلومات العرض لأجهزة Android TV وGoogle TV."
+      },
+      "note": null
+    },
+    {
+      "id": "secreto-tv-store",
+      "name": "Secreto TV Store",
+      "identifier": "com.secreto.tvstore",
+      "status": "released",
+      "channel": "github-apk",
+      "version": "1.0.0",
+      "platforms": {
+        "en": "Android TV / Google TV",
+        "fr": "Android TV / Google TV",
+        "ar": "Android TV / Google TV"
+      },
+      "operatingSystem": "Android TV, Google TV",
+      "playUrl": null,
+      "repositoryUrl": "https://github.com/mohamedlalah/Secreto-TV-Store",
+      "releaseUrl": "https://github.com/mohamedlalah/Secreto-TV-Store/releases/tag/v1.0.0",
+      "downloadUrl": "https://github.com/mohamedlalah/Secreto-TV-Store/releases/download/v1.0.0/SecretoTVStore-1.0.0.apk",
+      "sha256": "8828c2a93935e8d3d51581a8e243f2e54cc8ce8db6abd790c5212a7e550cca7b",
+      "downloaderCode": "1889088",
+      "pages": {
+        "en": "/products/secreto-tv-store/",
+        "fr": "/fr/products/secreto-tv-store/",
+        "ar": "/ar/products/secreto-tv-store/"
+      },
+      "icon": "/assets/img/tv-store/icon.webp",
+      "image": "/assets/img/tv-store/en-discover-dark.webp",
+      "category": {
+        "en": "App store",
+        "fr": "Boutique d’applications",
+        "ar": "متجر تطبيقات"
+      },
+      "description": {
+        "en": "A free, open-source app store with a signed catalog and verified installs.",
+        "fr": "Une boutique d’applications gratuite et open source, avec catalogue signé et installations vérifiées.",
+        "ar": "متجر تطبيقات مجاني ومفتوح المصدر بفهرس موقّع وتثبيت موثّق."
+      },
+      "note": null
+    },
+    {
+      "id": "secreto-tv-manager",
+      "name": "Secreto TV Manager",
+      "identifier": "com.secreto.tvmanager",
+      "status": "released",
+      "channel": "github-apk",
+      "version": "1.1.0",
+      "platforms": {
+        "en": "Android phone / tablet (8.0+)",
+        "fr": "Téléphone / tablette Android (8.0+)",
+        "ar": "هاتف / جهاز لوحي Android ‏(8.0+)"
+      },
+      "operatingSystem": "Android",
+      "playUrl": null,
+      "repositoryUrl": "https://github.com/mohamedlalah/SecretoTVManager",
+      "releaseUrl": "https://github.com/mohamedlalah/SecretoTVManager/releases/tag/v1.1.0",
+      "downloadUrl": "https://github.com/mohamedlalah/SecretoTVManager/releases/download/v1.1.0/Secreto-TV-Manager-1.1.0.apk",
+      "sha256": "8dd8aede270a95172d42707c65b50a908e1818e3c4019ce22b8d0a41cee520da",
+      "downloaderCode": null,
+      "pages": {
+        "en": "/products/secreto-tv-manager/",
+        "fr": "/fr/products/secreto-tv-manager/",
+        "ar": "/ar/products/secreto-tv-manager/"
+      },
+      "icon": "/assets/img/tv-manager/icon.png",
+      "image": "/assets/img/tv-manager/secreto-tv-manager-banner.jpg",
+      "category": {
+        "en": "TV management",
+        "fr": "Gestion de la TV",
+        "ar": "إدارة التلفاز"
+      },
+      "description": {
+        "en": "Manage your TV from your phone over wireless ADB: remote, apps, files and monitoring.",
+        "fr": "Gérez votre TV depuis votre téléphone via ADB sans fil : télécommande, applications, fichiers et surveillance.",
+        "ar": "أدر تلفازك من هاتفك عبر ADB اللاسلكي: التحكم والتطبيقات والملفات والمراقبة."
+      },
+      "note": null
+    },
+    {
+      "id": "secreto-tv-launcher",
+      "name": "Secreto TV Launcher",
+      "identifier": "com.secreto.tvlauncher",
+      "status": "released",
+      "channel": "github-apk",
+      "version": "1.3.3",
+      "platforms": {
+        "en": "Android TV / Google TV",
+        "fr": "Android TV / Google TV",
+        "ar": "Android TV / Google TV"
+      },
+      "operatingSystem": "Android TV, Google TV",
+      "playUrl": null,
+      "repositoryUrl": "https://github.com/mohamedlalah/SecretoTVLauncher",
+      "releaseUrl": "https://github.com/mohamedlalah/SecretoTVLauncher/releases/tag/v1.3.3",
+      "downloadUrl": "https://github.com/mohamedlalah/SecretoTVLauncher/releases/download/v1.3.3/SecretoTVLauncher-v1.3.3-vc11.apk",
+      "sha256": "72183db3665ff6e31b11a17888e4753056bea451f7f8367e4099c7d62ea5094c",
+      "downloaderCode": null,
+      "pages": {
+        "en": "/secreto-tv-launcher/?lang=en",
+        "fr": "/secreto-tv-launcher/?lang=fr",
+        "ar": "/secreto-tv-launcher/?lang=ar"
+      },
+      "icon": "/assets/img/secreto-tv-launcher-icon.svg",
+      "image": null,
+      "category": {
+        "en": "TV launcher",
+        "fr": "Lanceur TV",
+        "ar": "واجهة تلفاز"
+      },
+      "description": {
+        "en": "A customizable TV home screen with cinematic wallpapers, app search and prayer times.",
+        "fr": "Un écran d’accueil TV personnalisable avec fonds d’écran cinématiques, recherche et horaires de prière.",
+        "ar": "واجهة رئيسية قابلة للتخصيص مع خلفيات سينمائية وبحث عن التطبيقات ومواقيت الصلاة."
+      },
+      "note": null
+    },
+    {
+      "id": "secreto-tv-cleaner",
+      "name": "Secreto TV Cleaner",
+      "identifier": "com.secreto.tvcleaner",
+      "status": "released",
+      "channel": "github-apk",
+      "version": "1.0.0",
+      "platforms": {
+        "en": "Android TV / Google TV",
+        "fr": "Android TV / Google TV",
+        "ar": "Android TV / Google TV"
+      },
+      "operatingSystem": "Android TV, Google TV",
+      "playUrl": null,
+      "repositoryUrl": "https://github.com/mohamedlalah/SecretoTVCleaner",
+      "releaseUrl": "https://github.com/mohamedlalah/SecretoTVCleaner/releases/tag/v1.0.0",
+      "downloadUrl": "https://github.com/mohamedlalah/SecretoTVCleaner/releases/download/v1.0.0/Secreto-TV-Cleaner-v1.0.0.apk",
+      "sha256": "8865fcf64602254be24ce0606a3b1ef235991562830843aa162d7feaac5589d2",
+      "downloaderCode": null,
+      "pages": {
+        "en": "/products/secreto-tv-cleaner/",
+        "fr": "/fr/products/secreto-tv-cleaner/",
+        "ar": "/ar/products/secreto-tv-cleaner/"
+      },
+      "icon": "/assets/img/secreto-tv-cleaner-icon.svg",
+      "image": "/assets/img/tv-cleaner/banner.webp",
+      "category": {
+        "en": "App management",
+        "fr": "Gestion des applications",
+        "ar": "إدارة التطبيقات"
+      },
+      "description": {
+        "en": "Manage Android TV apps using authorized ADB connections; no root required.",
+        "fr": "Gestion des applications Android TV via ADB autorisé, sans root.",
+        "ar": "إدارة تطبيقات Android TV باستخدام اتصال ADB مصرح به، دون روت."
+      },
+      "note": null
+    },
+    {
+      "id": "remouse",
+      "name": "Remouse Multilingual",
+      "identifier": "com.remouse.tv",
+      "status": "released",
+      "channel": "github-apk",
+      "version": "3.0",
+      "platforms": {
+        "en": "Android TV / Google TV (7.0+)",
+        "fr": "Android TV / Google TV (7.0+)",
+        "ar": "Android TV / Google TV ‏(7.0+)"
+      },
+      "operatingSystem": "Android TV, Google TV",
+      "playUrl": null,
+      "repositoryUrl": "https://github.com/mohamedlalah/remouse",
+      "releaseUrl": "https://github.com/mohamedlalah/remouse/releases/tag/v3.0",
+      "downloadUrl": "https://github.com/mohamedlalah/remouse/releases/download/v3.0/Remouse-Multilingual-v3.0.apk",
+      "sha256": "6cc059061926f78d1e278d60e83382a3a9adcbb9570dff9880d8d801e2481799",
+      "downloaderCode": null,
+      "pages": {
+        "en": "/downloads/#app-remouse",
+        "fr": "/fr/downloads/#app-remouse",
+        "ar": "/ar/downloads/#app-remouse"
+      },
+      "icon": "/assets/img/remouse-icon.svg",
+      "image": null,
+      "category": {
+        "en": "Cursor control",
+        "fr": "Contrôle du curseur",
+        "ar": "التحكم بالمؤشر"
+      },
+      "description": {
+        "en": "Turns the TV remote’s D-pad into a free-moving cursor. Available in English, Arabic, French and Simplified Chinese.",
+        "fr": "Transforme les flèches de la télécommande en curseur libre. Disponible en anglais, arabe, français et chinois simplifié.",
+        "ar": "يحوّل أسهم جهاز التحكم إلى مؤشر يتحرك بحرية. متوفر بالإنجليزية والعربية والفرنسية والصينية المبسطة."
+      },
+      "note": {
+        "en": "Multilingual edition by Mohamed LALAH of the open-source Remouse project by zy0816 (MIT license). Requires enabling its Android accessibility service.",
+        "fr": "Édition multilingue par Mohamed LALAH du projet open source Remouse de zy0816 (licence MIT). Nécessite l’activation de son service d’accessibilité Android.",
+        "ar": "نسخة متعددة اللغات أعدّها Mohamed LALAH من مشروع Remouse مفتوح المصدر للمطوّر zy0816 (رخصة MIT). يتطلب تفعيل خدمة إمكانية الوصول الخاصة به في Android."
+      }
+    },
+    {
+      "id": "secretoboot",
+      "name": "SecretoBoot",
+      "identifier": null,
+      "status": "released",
+      "channel": "github-windows",
+      "version": "9.1.0",
+      "platforms": {
+        "en": "Windows PC (x64 UEFI)",
+        "fr": "PC Windows (x64 UEFI)",
+        "ar": "حاسوب Windows ‏(x64 UEFI)"
+      },
+      "operatingSystem": "Windows",
+      "playUrl": null,
+      "repositoryUrl": "https://github.com/mohamedlalah/SecretoBoot-Enterprise",
+      "releaseUrl": "https://github.com/mohamedlalah/SecretoBoot-Enterprise/releases/tag/v9.1.0",
+      "downloadUrl": "https://github.com/mohamedlalah/SecretoBoot-Enterprise/releases/download/v9.1.0/SecretoBoot_V9.1_Final_Universal.zip",
+      "sha256": "413de991660033178dc23e4606352aa0d597355f66cb5237a1f0f0cc80c92790",
+      "downloaderCode": null,
+      "pages": {
+        "en": "/downloads/#app-secretoboot",
+        "fr": "/fr/downloads/#app-secretoboot",
+        "ar": "/ar/downloads/#app-secretoboot"
+      },
+      "icon": "/assets/img/secretoboot/icon.webp",
+      "image": null,
+      "category": {
+        "en": "Boot manager",
+        "fr": "Gestionnaire de démarrage",
+        "ar": "مدير إقلاع"
+      },
+      "description": {
+        "en": "A multi-OS boot manager for compatible x64 UEFI Windows PCs, with a guided setup for Windows, Android-x86 / Bliss OS and Linux.",
+        "fr": "Un gestionnaire de démarrage multi-systèmes pour PC Windows x64 UEFI compatibles, avec configuration guidée pour Windows, Android-x86 / Bliss OS et Linux.",
+        "ar": "مدير إقلاع متعدد الأنظمة لحواسيب Windows المتوافقة (x64 UEFI)، مع إعداد موجّه لأنظمة Windows وLinux وAndroid-x86 وBliss OS."
+      },
+      "note": {
+        "en": "SecretoBoot changes the PC’s boot configuration and is not guaranteed to work on every PC. Back up your data and keep Windows recovery media ready first. The program is not digitally signed, so Windows may show a warning.",
+        "fr": "SecretoBoot modifie la configuration de démarrage du PC et son fonctionnement n’est pas garanti sur tous les PC. Sauvegardez vos données et préparez d’abord un support de récupération Windows. Le programme n’est pas signé numériquement : Windows peut afficher un avertissement.",
+        "ar": "يغيّر SecretoBoot إعدادات إقلاع الحاسوب، ولا يُضمن عمله على كل الحواسيب. انسخ بياناتك احتياطيًا وجهّز وسيط استرداد Windows أولًا. البرنامج غير موقّع رقميًا، لذلك قد يعرض Windows تحذيرًا."
+      }
+    },
+    {
+      "id": "secreto-prayer-clock",
+      "name": "Secreto Prayer Clock",
+      "identifier": null,
+      "status": "coming-soon",
+      "channel": "google-play",
+      "version": null,
+      "platforms": {
+        "en": "Android TV / Google TV",
+        "fr": "Android TV / Google TV",
+        "ar": "Android TV / Google TV"
+      },
+      "operatingSystem": "Android TV, Google TV",
+      "playUrl": null,
+      "repositoryUrl": null,
+      "releaseUrl": null,
+      "downloadUrl": null,
+      "sha256": null,
+      "downloaderCode": null,
+      "pages": {
+        "en": "/products/secreto-prayer-clock/",
+        "fr": "/fr/products/secreto-prayer-clock/",
+        "ar": "/ar/products/secreto-prayer-clock/"
+      },
+      "icon": "/assets/img/prayer-clock/icon.webp",
+      "image": null,
+      "category": {
+        "en": "Prayer times",
+        "fr": "Heures de prière",
+        "ar": "مواقيت الصلاة"
+      },
+      "description": {
+        "en": "A prayer times clock and screensaver for Android TV and Google TV.",
+        "fr": "Une horloge des heures de prière et un économiseur d’écran pour Android TV et Google TV.",
+        "ar": "ساعة لمواقيت الصلاة وشاشة توقف لأجهزة Android TV وGoogle TV."
+      },
+      "note": null
+    }
+  ]
+}

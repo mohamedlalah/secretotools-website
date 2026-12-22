@@ -21,7 +21,7 @@
 /assets/press-kit/*
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
 
-/assets/downloads/secretotools-press-assets-v3.6.zip
+/assets/downloads/*
   Cache-Control: public, max-age=31536000, immutable
 
 /*.html

@@ -1,5 +1,25 @@
 # SecretoTools Website Changelog
 
+## Website maintenance — December 2026 audit
+
+- Downloads Center (EN/FR/AR): lists all ten public products, with separate Google Play, GitHub APK and Windows / PC Tools sections and verified versions.
+- Secreto Hub, Secreto TV Shortcuts and Secreto TV Screen Test are shown as available on Google Play everywhere, with official links.
+- Corrected outdated versions for Secreto TV Manager (1.1.0), Secreto TV Launcher (1.3.3) and Secreto TV Screen Test (1.0.2).
+- Timeline, Developer Center and Press Kit statuses updated. Secreto Prayer Clock remains "coming soon".
+- Restored the full navigation, mobile menu and footer on the compact Cleaner, Shortcuts and Screen Test pages, and fixed a broken logo link.
+- Added missing canonical, hreflang, Open Graph and sitemap entries; replaced a Google Play developer link that returned 404.
+- The launcher page accepts `?lang=en|fr|ar`, so visitors keep their language.
+- The beta portal separates testing programs from released applications; unverified tester figures and old version plans were removed.
+- Replaced heavy images with optimized local WebP versions.
+- Added Remouse Multilingual 3.0 and SecretoBoot 9.1.0 (Windows).
+- Added `apps.json` as the single source of app data, with `tools/apps.py` to build and check the pages.
+- Added French and Arabic versions of the Shortcuts and Screen Test privacy pages and the Screen Test support page.
+- Press Kit now covers every released product, with a new asset package (v3.7).
+- Removed the unreleased version number from the Secreto Prayer Clock pages.
+- Internal repository files redirect to the 404 page.
+- Labelled groups such as the language switcher are now announced by screen readers; all HTML files pass validation.
+- Added `CLAUDE.md`, `PROJECT_STATUS.md` and `RELEASE_CHECKLIST.md`.
+
 ## Secreto TV Store 1.0.0 pages
 
 - Added the Secreto TV Store product page in English, French and Arabic (`/products/secreto-tv-store/`), with the official GitHub release APK, installation steps, APK verification, real 1.0.0 screenshots and GPL-3.0 attribution to OpenShelf.
