@@ -1,3 +1,8 @@
+# SecretoTools website
+
+Static multilingual website (English, French, Arabic) of https://secretotools.com, hosted on Cloudflare.
+How it is built and maintained: `CLAUDE.md`. Current state: `PROJECT_STATUS.md`. The notes below are history.
+
 # SecretoTools Website v5.3 — Final QA & Enterprise Polish
 
 This build restores the complete content architecture from the production-ready v3.8/v4.x line while keeping French and Arabic localization. It is a static HTML/CSS/JavaScript website designed for GitHub and Cloudflare Pages.

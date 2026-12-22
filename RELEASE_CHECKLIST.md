@@ -20,17 +20,18 @@ App: ________ Version: ________ Date: ________
 
 ## 4. Website content (EN, FR and AR)
 - [ ] `apps.json` updated, then `python3 tools/apps.py online`, `build` and `check` all succeed (details in `CLAUDE.md`)
-- [ ] App page: version, status, download button, screenshots, JSON-LD (`softwareVersion`, `downloadUrl`)
-- [ ] Wording of the home and `products/` cards still true; new app added to both and to the `products/` JSON-LD list
-- [ ] Generated sections look right: `downloads/`, `timeline/`, `press/`, `developer/` counts, `beta`
-- [ ] Press ZIP rebuilt under a new version number if icons or screenshots changed
+- [ ] App page: version, status, download button, screenshots; its texts are in `tools/site/content/`
+- [ ] Wording of the home and `products/` pages still true; a new app also needs a page in `tools/site/`
+- [ ] Generated pages look right: `downloads/`, `timeline/`, `press/`, `developer/` counts, `beta`
+- [ ] `releasedOn` set, and the home page "Latest updates" list shows the release
+- [ ] `python3 tools/press_kit.py` run, so the media kit has the new facts, icon and screenshots
 - [ ] `secreto-tv-launcher/` or `secreto-tv-store/` page, if it is that app
 - [ ] Search the repository for the previous version number
 - [ ] French and Arabic say the same as English, and Arabic displays right to left
 
 ## 5. SEO
 - [ ] Title, description, canonical, hreflang and Open Graph on new pages
-- [ ] New pages added to `sitemap.xml`
+- [ ] New pages appear in `sitemap.xml` (written by the build)
 - [ ] New or changed URLs, and new internal files, covered in `_redirects`
 
 ## 6. Checks before deployment
