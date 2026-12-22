@@ -51,7 +51,7 @@ Rollback after a bad deployment:
 
 ### Build setting that leaves internal files out
 
-Approved in principle; the owner sets it in the Cloudflare dashboard (Workers & Pages, `secretotools-website`, Settings, Build). See `PROJECT_STATUS.md` for whether it is active. It changes no site file, URL or framework.
+Approved in principle; the owner sets it in the Cloudflare dashboard (Workers & Pages, `secretotools-website`, Settings, Build). See `PROJECT_STATUS.md` for whether it is active. Check on any deployment: `/CLAUDE%2Emd` must return 404. It changes no site file, URL or framework.
 
 Build command:
 
