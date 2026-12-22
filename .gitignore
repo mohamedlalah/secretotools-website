@@ -1,0 +1,7 @@
+# macOS metadata
+.DS_Store
+
+# Local tool settings and Python cache
+.claude/
+.wrangler/
+__pycache__/

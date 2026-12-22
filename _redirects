@@ -1,3 +1,20 @@
+# Internal repository files: not part of the website
+/README.md /404 302
+/CHANGELOG.md /404 302
+/CLAUDE.md /404 302
+/PROJECT_STATUS.md /404 302
+/RELEASE_CHECKLIST.md /404 302
+/RELEASE_CHECKLIST_V5.3.md /404 302
+/BUILD_REPORT.json /404 302
+/LOCALIZATION_REPORT.json /404 302
+/LOCALIZATION_AUDIT_V5.2.json /404 302
+/QA_REPORT_V5.3.json /404 302
+/OG_IMAGE_README.txt /404 302
+/.gitignore /404 302
+/.github/FUNDING.yml /404 302
+/tools/apps.py /404 302
+/apps.json /404 302
+
 /privacy /privacy-policy/ 301
 /privacy-policy /privacy-policy/ 301
 /privacy.html /privacy-policy/ 301
@@ -44,10 +61,10 @@
 /ar/beta/ /ar/beta 301
 /ar/beta.html /ar/beta 301
 
-/products/secreto-tv-launcher/ /secreto-tv-launcher/ 301
-/products/secreto-tv-launcher /secreto-tv-launcher/ 301
-/fr/products/secreto-tv-launcher/ /secreto-tv-launcher/ 301
-/ar/products/secreto-tv-launcher/ /secreto-tv-launcher/ 301
+/products/secreto-tv-launcher/ /secreto-tv-launcher/?lang=en 301
+/products/secreto-tv-launcher /secreto-tv-launcher/?lang=en 301
+/fr/products/secreto-tv-launcher/ /secreto-tv-launcher/?lang=fr 301
+/ar/products/secreto-tv-launcher/ /secreto-tv-launcher/?lang=ar 301
 /products/secreto-tv-store /products/secreto-tv-store/ 301
 /fr/products/secreto-tv-store /fr/products/secreto-tv-store/ 301
 /ar/products/secreto-tv-store /ar/products/secreto-tv-store/ 301

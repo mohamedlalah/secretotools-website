@@ -134,3 +134,7 @@
 #products .home-products-grid>.product-card .cta{margin-top:auto;padding-top:12px}
 #products .home-products-grid>.product-card .product-icon{width:72px!important;height:72px!important}
 @media(max-width:760px){#products .home-products-grid{grid-template-columns:minmax(0,1fr)!important;grid-auto-rows:auto!important}#products .home-products-grid>.product-card,#products .home-products-grid>.product-card.featured{min-height:240px!important;grid-template-columns:60px minmax(0,1fr)!important;padding:16px!important}#products .home-products-grid>.product-card .product-icon{width:60px!important;height:60px!important}}
+/* Keep linked sections and app cards clear of the sticky header */
+.section[id],.download-product[id]{scroll-margin-top:84px}
+/* Arabic: list checkmarks on the reading side */
+[dir="rtl"] .feature-points li{padding:9px 26px 9px 0}[dir="rtl"] .feature-points li:before{left:auto;right:0}
