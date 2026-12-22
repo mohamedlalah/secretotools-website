@@ -4,24 +4,28 @@ Last updated: 22 December 2026
 
 ## Current work: new design (checkpoint, 22 December 2026)
 
-- Branch `design/website-4.0`, started from `ccd4b6e`. **The owner approved the commit, the push and a pull request for a Cloudflare preview. Merging into `main` still needs the owner's explicit final approval.** The live website is unchanged.
+- **Website 4.0 is on a Cloudflare preview and passed its checks. It is not merged and not in production. Merging into `main` needs the owner's explicit final approval.**
+- Pull request 3: https://github.com/mohamedlalah/secretotools-website/pull/3 (branch `design/website-4.0`, started from `ccd4b6e`). Tested site commit: `2694b06`; later commits on the branch change only the project documents.
+- Preview: https://design-website-4-0.secretotools-website.pages.dev
 - **116 pages**: 38 page types in English, French and Arabic (114), plus `/secreto-tv-launcher/` and `/secreto-tv-store/`. The live site has 107: the 9 more are SecretoBoot (6) and the Launcher's own language addresses (3). No former page or file is missing. 18 old HTML files stay behind redirects. Sitemap: 112 addresses.
 - Pages are generated: read "Structure" and "App data" in `CLAUDE.md` before changing anything.
 - Decided by the owner: Moroccan Premium design; Arabic in IBM Plex Sans Arabic with Amiri for large statements; founder sentence in three languages; SecretoBoot starts from `SecretoBoot.cmd` and has its own page; Launcher address per language; Timeline, Developer Center and Press Kit in the footer; existing YouTube, Instagram, sponsor and project links stay, no new ones.
 - Added in the last step: automatic "Latest updates" and the mission text on the home page; Press Kit v4.0 with the new logo; release dates in `apps.json`.
 - App data checked online on 22 December 2026: ten released apps; six GitHub files downloaded and their SHA-256 values match; Downloader code 1889088; Secreto Prayer Clock is not on Google Play and stays "coming soon".
-- Tested locally in Cloudflare's emulator: layout from 320 to 1920 px, interactions, keyboard, WebKit, 432 former addresses, 4,408 internal links, HTML validation. Lighthouse performance 99 to 100 on 12 page and device combinations; accessibility, best practices and SEO 100. Not tested: the Safari app, Firefox, real phones and TVs, the Downloader app, screen readers, sending a support email.
+- Passed on the real preview: 427 public files identical to the commit, and the 18 old pages redirect; 24 internal addresses closed; 415 former public addresses still work; 112 sitemap addresses, canonical, language links, icons and sharing images; 6,060 layout checks from 320 to 1920 px; 132 interactions (menus, TV remote, Downloads search and filters, support form); Launcher language links; WebKit; Lighthouse 100 in every category on 8 runs, and 100 for accessibility, best practices and SEO on 8 more pages.
+- Preview only, not an SEO problem: Cloudflare sends `X-Robots-Tag: noindex` on previews. The pages themselves have no `noindex`. Check after publication that the live site does not send it.
+- Not tested: the Safari app, Firefox, real phones and TVs, the Downloader app, screen readers, sending a support email, installing the apps, link previews inside social networks.
 - Cloudflare build setting: **no change needed**. The exact command was run on a copy: 447 public files, none internal.
 - Site icons and sharing images now use the approved star, in three languages.
 - Pictures still to supply: matching Store light and dark pair, Manager 1.1.0 captures, SecretoBoot captures, clean Launcher home screens, optional founder portrait.
 
 ### Publishing the new design (each step needs the owner's approval)
 
-1. Commit and push `design/website-4.0` (approved 22 December 2026). Cloudflare creates a preview. The repository and the preview address are public.
-2. On the preview: "Deployment steps for the next change" below, plus the support form, the Press Kit download, `/secreto-tv-launcher/?lang=en`, and `/tools/site/core%2Epy` and `/apps%2Ejson`, which must return 404.
-3. Pull request, then merge with a merge commit. Note the previous production deployment first.
+1. Done: commit, push, pull request 3 and preview checks.
+2. Only after the owner's final approval: merge pull request 3 with a merge commit.
+3. Cloudflare deploys `main` to production. The deployment live before the merge is `22c26b17` (commit `ccd4b6e`).
 4. Repeat the checks on the live site.
-5. Rollback: in Cloudflare, the production deployment that was live before the merge; then `git revert -m 1 <merge commit>` through a pull request. Launcher addresses stay safe after a rollback: the old redirects lead to pages that exist in both versions.
+5. Rollback: in Cloudflare, "Rollback to this deployment" on production deployment `22c26b17`; then `git revert -m 1 <merge commit>` through a pull request. Launcher addresses stay safe after a rollback: the old redirects lead to pages that exist in both versions.
 
 ## Where things stand
 

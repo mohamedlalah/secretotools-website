@@ -48,7 +48,7 @@ To publish an app that was "coming soon", also set `status` to `released`, fill 
 
 ## Deployment and rollback
 
-Pushing a branch other than `main` creates a Cloudflare Pages preview. Merging into `main` deploys to production. The steps, the current production version and the rollback target are in `PROJECT_STATUS.md`.
+Pushing a branch other than `main` creates a Cloudflare Pages preview. Merging into `main` deploys to production. Previews always answer `X-Robots-Tag: noindex`; the live site must not. The steps, the current production version and the rollback target are in `PROJECT_STATUS.md`.
 
 Rollback after a bad deployment:
 
