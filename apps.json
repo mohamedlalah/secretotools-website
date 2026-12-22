@@ -9,6 +9,7 @@
       "status": "released",
       "channel": "google-play",
       "version": "1.0.1",
+      "releasedOn": "2026-07-27",
       "platforms": {
         "en": "Android TV / Google TV",
         "fr": "Android TV / Google TV",
@@ -47,6 +48,7 @@
       "status": "released",
       "channel": "google-play",
       "version": "1.0.3",
+      "releasedOn": "2026-09-08",
       "platforms": {
         "en": "Android TV / Google TV",
         "fr": "Android TV / Google TV",
@@ -85,6 +87,7 @@
       "status": "released",
       "channel": "google-play",
       "version": "1.2.0",
+      "releasedOn": "2026-11-10",
       "platforms": {
         "en": "Android TV / Google TV",
         "fr": "Android TV / Google TV",
@@ -123,6 +126,7 @@
       "status": "released",
       "channel": "google-play",
       "version": "1.0.2",
+      "releasedOn": "2026-10-18",
       "platforms": {
         "en": "Android TV / Google TV",
         "fr": "Android TV / Google TV",
@@ -161,6 +165,7 @@
       "status": "released",
       "channel": "github-apk",
       "version": "1.0.0",
+      "releasedOn": "2026-12-08",
       "platforms": {
         "en": "Android TV / Google TV",
         "fr": "Android TV / Google TV",
@@ -199,6 +204,7 @@
       "status": "released",
       "channel": "github-apk",
       "version": "1.1.0",
+      "releasedOn": "2026-11-11",
       "platforms": {
         "en": "Android phone / tablet (8.0+)",
         "fr": "Téléphone / tablette Android (8.0+)",
@@ -237,6 +243,7 @@
       "status": "released",
       "channel": "github-apk",
       "version": "1.3.3",
+      "releasedOn": "2026-11-19",
       "platforms": {
         "en": "Android TV / Google TV",
         "fr": "Android TV / Google TV",
@@ -250,9 +257,9 @@
       "sha256": "72183db3665ff6e31b11a17888e4753056bea451f7f8367e4099c7d62ea5094c",
       "downloaderCode": null,
       "pages": {
-        "en": "/secreto-tv-launcher/?lang=en",
-        "fr": "/secreto-tv-launcher/?lang=fr",
-        "ar": "/secreto-tv-launcher/?lang=ar"
+        "en": "/products/secreto-tv-launcher/",
+        "fr": "/fr/products/secreto-tv-launcher/",
+        "ar": "/ar/products/secreto-tv-launcher/"
       },
       "icon": "/assets/img/secreto-tv-launcher-icon.svg",
       "image": null,
@@ -275,6 +282,7 @@
       "status": "released",
       "channel": "github-apk",
       "version": "1.0.0",
+      "releasedOn": "2026-10-20",
       "platforms": {
         "en": "Android TV / Google TV",
         "fr": "Android TV / Google TV",
@@ -313,6 +321,7 @@
       "status": "released",
       "channel": "github-apk",
       "version": "3.0",
+      "releasedOn": "2026-09-21",
       "platforms": {
         "en": "Android TV / Google TV (7.0+)",
         "fr": "Android TV / Google TV (7.0+)",
@@ -355,6 +364,7 @@
       "status": "released",
       "channel": "github-windows",
       "version": "9.1.0",
+      "releasedOn": "2026-08-27",
       "platforms": {
         "en": "Windows PC (x64 UEFI)",
         "fr": "PC Windows (x64 UEFI)",
@@ -368,9 +378,9 @@
       "sha256": "413de991660033178dc23e4606352aa0d597355f66cb5237a1f0f0cc80c92790",
       "downloaderCode": null,
       "pages": {
-        "en": "/downloads/#app-secretoboot",
-        "fr": "/fr/downloads/#app-secretoboot",
-        "ar": "/ar/downloads/#app-secretoboot"
+        "en": "/products/secretoboot/",
+        "fr": "/fr/products/secretoboot/",
+        "ar": "/ar/products/secretoboot/"
       },
       "icon": "/assets/img/secretoboot/icon.webp",
       "image": null,
@@ -397,6 +407,7 @@
       "status": "coming-soon",
       "channel": "google-play",
       "version": null,
+      "releasedOn": null,
       "platforms": {
         "en": "Android TV / Google TV",
         "fr": "Android TV / Google TV",
