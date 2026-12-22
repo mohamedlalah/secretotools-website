@@ -8,7 +8,8 @@ Last updated: 22 December 2026
 - Pull request to `main`: https://github.com/mohamedlalah/secretotools-website/pull/2 (open, **not merged**).
 - Cloudflare preview, latest commit: https://maintenance-website-audit-de.secretotools-website.pages.dev
 - Production still runs `68f2487`. Nothing from this work is live.
-- The owner saved the build setting that leaves internal files out (22 December 2026). Verification on a new preview is in progress.
+- The build setting that leaves internal files out is **active** and verified on the preview. It also applies to the next production build.
+- Readiness: **PASS**, waiting for the owner's final approval to merge.
 - What changed in detail: top entry of `CHANGELOG.md`. App data and how to maintain it: `apps.json` and "App data" in `CLAUDE.md`.
 
 ## Completed
@@ -27,8 +28,7 @@ Last updated: 22 December 2026
 
 ## Waiting for the owner
 
-1. In Cloudflare, set the build command and output directory from `CLAUDE.md`, then retry the latest preview deployment. Check that `/CLAUDE%2Emd` and `/apps%2Ejson` return 404 on the preview.
-2. Review and approve the preview. **No merge into `main` before that.**
+1. Approve the preview and the merge of pull request 2 into `main`. **No merge before that**; merging deploys to production.
 
 ## Separate maintenance tasks (other repositories, not started)
 
@@ -37,11 +37,15 @@ Last updated: 22 December 2026
 
 ## Test results on the Cloudflare preview (22 December 2026)
 
-- Passed: all 107 pages and 144 assets are identical to the commit; 214 browser checks (phone and desktop widths, EN, FR and AR) without problems.
-- Passed: launcher redirects open the right language in EN, FR and AR; other redirects, the 404 page and security headers work.
+Final run on the first deployment made with the new build setting (commit `e6e0081`).
+
+- Passed: the build. All 107 pages and 144 assets are identical to the commit.
+- Passed: all 15 internal files are left out. Normal addresses redirect to the 404 page and encoded ones return 404.
+- Passed: 214 browser checks (phone and desktop widths, EN, FR and AR); launcher redirects keep the language; other redirects, the 404 page and security headers work.
+- Passed: 41 external links, SHA-256 values of the 6 GitHub downloads, and the Downloader code.
 - Passed: no existing page, sitemap URL, canonical, title or structured data was lost compared with `main`.
-- Lighthouse, 3 pages, mobile: performance, accessibility and best practices 100 (production: 99, 100 and 92). SEO shows 69 only because Cloudflare marks previews `noindex`.
-- **Open**: internal files redirect at their normal addresses, but encoded addresses such as `/CLAUDE%2Emd` still show them until the build setting is active.
+- Lighthouse, 4 pages, mobile: performance, accessibility and best practices 100. SEO shows 69 only because Cloudflare marks previews `noindex`.
+- Note: Cloudflare can keep old copies of files that were opened before for up to one week. After a change like this, test on the deployment's own address (`<id>.secretotools-website.pages.dev`), or add `?fresh=1`.
 
 ## Test results (22 December 2026, local)
 
@@ -50,11 +54,10 @@ Last updated: 22 December 2026
 - Passed: HTML validation of all files with no errors, JSON-LD, internal links, 41 external links, sitemap (104 URLs), `git diff --check`.
 - Passed: launcher gallery (open, next, close with Escape).
 - Lighthouse in the emulator, 4 runs: 100 in every category. Earlier runs on 7 pages: performance 99 to 100, other categories 100.
-- Passed: 15 internal files redirect to `/404` at their normal addresses. Not covered: encoded addresses.
 - Passed: privacy translations compared sentence by sentence with the English; two phrases tightened. This is a language check, not legal advice.
-- Privacy policies compared with public evidence: both Google Play Data safety sections say no data is collected or shared, and the public source (Shortcuts 1.1.0, Screen Test 1.0.1) has no Internet permission, network code, or advertising, analytics or account library. Not verifiable from public sources: the current Play builds (1.2.0 and 1.0.2), whose source is not published.
+- Privacy policies compared with public evidence for the current versions. Shortcuts 1.2.0: the public `play-store-v1.2.0` source has only Bluetooth permissions, with no network code or advertising, analytics or account library. Screen Test 1.0.2: Google Play lists no Internet, location, storage or other sensitive permission. Google Play Data safety for both: no data collected or shared. Not verifiable from public sources: the source of Screen Test 1.0.2, and whether the published Shortcuts build matches that branch.
 - Passed: the build command, on copies of this branch and of `main`. It leaves out exactly the 15 internal files, normal and encoded addresses no longer show them, and all 107 pages still work.
-- Not tested: the build setting on Cloudflare itself, installing the apps, real TVs and phones, screen readers.
+- Not tested: installing the apps, real TVs and phones, screen readers.
 
 ## Deployment steps
 
@@ -64,7 +67,7 @@ Steps 1 and 2 are done. Step 4 needs the owner's approval.
 2. **Push and pull request**: done. Further pushes update the preview.
 3. **Preview**: open the link in the "Cloudflare Pages" check of the pull request, or in the dashboard under Workers & Pages, `secretotools-website`, Deployments. Check there:
    - home, products, downloads, press, timeline and beta in EN, FR and AR, on a phone and a computer;
-   - `/CLAUDE.md` and `/apps.json` lead to the 404 page;
+   - `/CLAUDE.md` leads to the 404 page and `/CLAUDE%2Emd` returns 404;
    - `/fr/products/secreto-tv-launcher/` opens the launcher page in French;
    - one Google Play, one APK and the SecretoBoot download.
 4. **Merge** the pull request into `main`. Cloudflare deploys to production.

@@ -11,7 +11,7 @@ Read `PROJECT_STATUS.md` first for current state and open questions. Use `RELEAS
 - `secreto-tv-launcher/index.html` is a self-contained trilingual page (JavaScript switcher, `?lang=en|fr|ar`, Arabic by default). `_redirects` sends `/products/secreto-tv-launcher/` there, so the three files under `*/products/secreto-tv-launcher/` are not reachable in production.
 - `secreto-tv-store/index.html` is the script-free page for TV browsers and the Downloader code.
 - Root `support.html`, `contact.html`, `privacy.html`, `terms.html` (and their `fr/`, `ar/` versions) are legacy files hidden behind redirects.
-- The whole repository is deployed. `_redirects` hides internal files at their normal addresses only: Cloudflare skips the rules for encoded ones such as `/CLAUDE%2Emd`, and the files are public on GitHub anyway. Never put confidential information in them, and add a rule for each new internal file.
+- The Cloudflare build command leaves the internal files out, and `_redirects` sends their normal addresses to the 404 page. They are still public on GitHub: never put confidential information in them, and add each new internal file to both.
 
 ## App data
 
@@ -51,7 +51,7 @@ Rollback after a bad deployment:
 
 ### Build setting that leaves internal files out
 
-Approved in principle; the owner sets it in the Cloudflare dashboard (Workers & Pages, `secretotools-website`, Settings, Build). See `PROJECT_STATUS.md` for whether it is active. Check on any deployment: `/CLAUDE%2Emd` must return 404. It changes no site file, URL or framework.
+Active since 22 December 2026, in the Cloudflare dashboard (Workers & Pages, `secretotools-website`, Settings, Build). Check on any deployment: `/CLAUDE%2Emd` must return 404. Cloudflare may serve an old copy for up to one week, so test on the deployment's own address or add `?fresh=1`. It changes no site file, URL or framework.
 
 Build command:
 
