@@ -12,6 +12,9 @@
 /assets/icons/*
   Cache-Control: public, max-age=604800, stale-while-revalidate=2592000
 
+/assets/fonts/*
+  Cache-Control: public, max-age=31536000, immutable
+
 /assets/css/*
   Cache-Control: public, max-age=0, must-revalidate
 

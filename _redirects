@@ -12,7 +12,7 @@
 /OG_IMAGE_README.txt /404 302
 /.gitignore /404 302
 /.github/FUNDING.yml /404 302
-/tools/apps.py /404 302
+/tools/* /404 302
 /apps.json /404 302
 
 /privacy /privacy-policy/ 301
@@ -61,11 +61,18 @@
 /ar/beta/ /ar/beta 301
 /ar/beta.html /ar/beta 301
 
-/products/secreto-tv-launcher/ /secreto-tv-launcher/?lang=en 301
-/products/secreto-tv-launcher /secreto-tv-launcher/?lang=en 301
-/fr/products/secreto-tv-launcher/ /secreto-tv-launcher/?lang=fr 301
-/ar/products/secreto-tv-launcher/ /secreto-tv-launcher/?lang=ar 301
+# Launcher: each language has its own page. /secreto-tv-launcher/ stays a real page (Arabic, ?lang= still works): never redirect it here.
+/products/secreto-tv-launcher /products/secreto-tv-launcher/ 301
+/fr/products/secreto-tv-launcher /fr/products/secreto-tv-launcher/ 301
+/ar/products/secreto-tv-launcher /ar/products/secreto-tv-launcher/ 301
+/secreto-tv-launcher /secreto-tv-launcher/ 301
 /products/secreto-tv-store /products/secreto-tv-store/ 301
 /fr/products/secreto-tv-store /fr/products/secreto-tv-store/ 301
 /ar/products/secreto-tv-store /ar/products/secreto-tv-store/ 301
 /secreto-tv-store /secreto-tv-store/ 301
+/products/secretoboot /products/secretoboot/ 301
+/products/secretoboot/guide /products/secretoboot/guide/ 301
+/fr/products/secretoboot /fr/products/secretoboot/ 301
+/fr/products/secretoboot/guide /fr/products/secretoboot/guide/ 301
+/ar/products/secretoboot /ar/products/secretoboot/ 301
+/ar/products/secretoboot/guide /ar/products/secretoboot/guide/ 301
