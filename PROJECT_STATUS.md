@@ -8,7 +8,7 @@ Last updated: 22 December 2026
 - Pull request to `main`: https://github.com/mohamedlalah/secretotools-website/pull/2 (open, **not merged**).
 - Cloudflare preview, latest commit: https://maintenance-website-audit-de.secretotools-website.pages.dev
 - Production still runs `68f2487`. Nothing from this work is live.
-- The build setting that leaves internal files out is **not active yet**.
+- The owner saved the build setting that leaves internal files out (22 December 2026). Verification on a new preview is in progress.
 - What changed in detail: top entry of `CHANGELOG.md`. App data and how to maintain it: `apps.json` and "App data" in `CLAUDE.md`.
 
 ## Completed
