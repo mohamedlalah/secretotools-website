@@ -6,28 +6,34 @@ Read `PROJECT_STATUS.md` first for current state and open questions. Use `RELEAS
 
 ## Structure
 
-- English at the root, French in `fr/`, Arabic (RTL) in `ar/`. Every page is hand-written per language: a change to app information must be made in all three.
-- `styles.css` and `app.js` serve the main site. `assets/css/*.css` holds product-specific styles.
-- `secreto-tv-launcher/index.html` is a self-contained trilingual page (JavaScript switcher, `?lang=en|fr|ar`, Arabic by default). `_redirects` sends `/products/secreto-tv-launcher/` there, so the three files under `*/products/secreto-tv-launcher/` are not reachable in production.
+**Never edit an HTML page or `sitemap.xml` by hand: they are generated.** Change the source, then run `python3 tools/apps.py build`. The website itself stays static HTML; the generator runs only on the maintainer's computer and needs only Python 3.
+
+- `apps.json`: every fact about the apps (see "App data").
+- `tools/site/content/{en,fr,ar}/`: the wording of each page, one file per page and language, with its title, description, canonical and hreflang. A change must be made in the three languages. `{v:app-id}` stands for that app's current version. A version that is a dated fact ("tested with v1.1.0") stays plain text.
+- `tools/site/pages/*.py`: layout of each page and the short interface labels (`_("English","Français","العربية")`). `tools/site/core.py`: header, footer, download panel and other shared parts. `tools/site/build.py`: list of pages, and old section addresses to keep.
+- `assets/css/site.css` (design system), `home.css`, `inner.css`; `assets/js/site.js`, `home.js`; `assets/fonts/` (self-hosted, open licences); `assets/img/site/` (screens in several sizes). CSS and JavaScript addresses carry a content hash, set by the build.
+- `tools/site/brand.py`: the official logo drawings, colours, typefaces and usage rules, shown on the Press Kit page. `tools/press_kit.py` writes the media kit ZIP from it, `apps.json` and the page texts. Older kits (v3.6, v3.7) and the blue logos stay as history: never change or delete them.
+- Site icons (`favicon.svg`, `favicon.ico`, `apple-touch-icon.png`, `assets/icons/star/`) and the sharing images of each language (`assets/img/share/`) are drawn by `python3 tools/brand_images.py`. Product pages with their own sharing picture are listed in `OWN` in `tools/site/core.py`. App icons are never changed.
+- The home page "Latest updates" list is automatic: the three newest `releasedOn` dates and the newest journal article.
+- To replace a picture, run the matching helper of `tools/images.sh` with the same name: the layout does not change. Use real screenshots only.
+- English at the root, French in `fr/`, Arabic (right to left) in `ar/`.
+- `secreto-tv-launcher/` is the first Launcher address. It must stay a real page that opens in Arabic, and `?lang=en|fr|ar` must keep working (videos, QR codes, backlinks). It sends English and French visitors to `/products/secreto-tv-launcher/` and `/fr/products/secreto-tv-launcher/`. Never add a redirect between these addresses in `_redirects`: browsers still remember the former opposite redirect, and the two would loop.
 - `secreto-tv-store/index.html` is the script-free page for TV browsers and the Downloader code.
-- Root `support.html`, `contact.html`, `privacy.html`, `terms.html` (and their `fr/`, `ar/` versions) are legacy files hidden behind redirects.
-- The Cloudflare build command leaves the internal files out, and `_redirects` sends their normal addresses to the 404 page. They are still public on GitHub: never put confidential information in them, and add each new internal file to both.
+- Root `support.html`, `contact.html`, `privacy.html`, `terms.html` (and `fr/`, `ar/` versions), `download/` and `beta/` are legacy files hidden behind redirects. `styles.css`, `app.js`, the other files of `assets/css/` and the older images are no longer used by the pages, but stay for saved links.
+- The Cloudflare build command leaves the internal files out (all of `tools/` included), and `_redirects` sends their normal addresses to the 404 page. They are still public on GitHub: never put confidential information in them, and add each new internal file to both.
 
 ## App data
 
-`apps.json` is the single source of truth for names, identifiers, platforms, versions, status, links, SHA-256 values, the Downloader code, localized descriptions, page paths and images. `tools/apps.py` (Python 3, standard library only) connects it to the pages. The pages stay static HTML.
-
-- **Written by `build`**: everything between `<!-- apps:… -->` and `<!-- /apps:… -->` (downloads cards, press products, timeline and beta release lists), the app JSON-LD of `downloads/` and `timeline/`, released/coming-soon counts, and versions and APK links in home and product cards. Never edit these by hand.
-- **Written by hand, compared by `check`**: each app's own page, its JSON-LD, `secreto-tv-launcher/`, `secreto-tv-store/`, and all other wording. Journal and changelog history is not checked.
+`apps.json` is the single source of truth for names, identifiers, platforms, versions, status, links, SHA-256 values, the Downloader code, localized descriptions, page paths and images.
 
 To release a new version:
 
-1. Edit the app in `apps.json` (`version`, `releaseUrl`, `downloadUrl`, `sha256`) and set `verifiedOn`.
+1. Edit the app in `apps.json` (`version`, `releasedOn`, `releaseUrl`, `downloadUrl`, `sha256`) and set `verifiedOn`. `releasedOn` is the GitHub publication date, or "Updated on" in Google Play.
 2. `python3 tools/apps.py online` compares it with Google Play, GitHub and the Downloader code.
-3. `python3 tools/apps.py build`
-4. `python3 tools/apps.py check` lists the hand-written pages still to change, in EN, FR and AR. Repeat until it prints `OK`.
+3. `python3 tools/apps.py build` writes every page and `sitemap.xml`.
+4. `python3 tools/apps.py check` reports pages that are not up to date and texts that still speak about an older version. Correct the texts in `tools/site/content/`, build again, and repeat until it prints `OK`. If it says the Press Kit ZIP is out of date, run `python3 tools/press_kit.py`.
 
-To publish an app that was "coming soon", also set `status` to `released` and fill in its identifier and links.
+To publish an app that was "coming soon", also set `status` to `released`, fill in its identifier and links, and review its texts.
 
 ## Rules
 
@@ -37,7 +43,7 @@ To publish an app that was "coming soon", also set `status` to `released` and fi
 - Do not add new YouTube, Telegram, social or secretofnet.com links until the owner lifts that decision.
 - Keep older GitHub releases. The website recommends the latest verified version only.
 - SecretoBoot belongs in the separate Windows / PC Tools section. Credit the original Remouse project wherever Remouse Multilingual is presented.
-- Preserve the visual identity, URLs and historical journal/changelog entries.
+- Preserve the visual identity (Moroccan Premium: `#071C18` `#103C32` `#F2EFE5` `#C5A46D` `#F8FAFC`, eight-point star, subtle Zellige), official app icons, URLs and historical journal/changelog entries.
 - Do not commit, push, merge or deploy without the owner's approval.
 
 ## Deployment and rollback
@@ -51,7 +57,7 @@ Rollback after a bad deployment:
 
 ### Build setting that leaves internal files out
 
-Active since 22 December 2026, in the Cloudflare dashboard (Workers & Pages, `secretotools-website`, Settings, Build). Check on any deployment: `/CLAUDE%2Emd` must return 404. Cloudflare may serve an old copy for up to one week, so test on the deployment's own address or add `?fresh=1`; to remove one, purge that exact URL (`PROJECT_STATUS.md`). It changes no site file, URL or framework.
+Active since 22 December 2026 (also right for the new design: `tools` is already in it), in the Cloudflare dashboard (Workers & Pages, `secretotools-website`, Settings, Build). Check on any deployment: `/CLAUDE%2Emd` must return 404. Cloudflare may serve an old copy for up to one week, so test on the deployment's own address or add `?fresh=1`; to remove one, purge that exact URL (`PROJECT_STATUS.md`). It changes no site file, URL or framework.
 
 Build command:
 
